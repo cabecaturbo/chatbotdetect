@@ -1,0 +1,17 @@
+{
+  "name": "chatbotdetect",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n api,web \"npm --prefix apps/api run dev\" \"npm --prefix apps/web run dev\"",
+    "dev:api": "npm --prefix apps/api run dev",
+    "dev:web": "npm --prefix apps/web run dev",
+    "build": "npm --prefix apps/api run build && npm --prefix apps/web run build",
+    "start": "npm --prefix apps/api run start",
+    "test": "npm --prefix apps/api run test && npm --prefix apps/web run test",
+    "lint": "npm --prefix apps/api run lint && npm --prefix apps/web run lint"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
